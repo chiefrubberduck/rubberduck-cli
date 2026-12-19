@@ -2,7 +2,6 @@
 
 a meditating rubber duck for your terminal.
 
-![the duck at night, dawn, day, and in a storm](assets/duck-scenes.png)
 
 ```
                                                               ........             =
