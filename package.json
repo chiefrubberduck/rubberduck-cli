@@ -4,7 +4,7 @@
     "chiefrubberduck": "bin/cli.js",
     "duck": "bin/cli.js"
   },
-  "description": "a meditating rubber duck for your terminal. bobbing beside your ai coding harness, ferrying souls across the ocean of maya (and bugs).",
+  "description": "a meditating rubber duck for your terminal. seasons, a duckling, enlightenment tracking. bobbing beside your ai coding harness, ferrying souls across the ocean of maya (and bugs).",
   "engines": {
     "node": ">=16"
   },
@@ -12,6 +12,7 @@
     "bin",
     "lib",
     "README.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "homepage": "https://chiefrubberduck.com",
@@ -31,10 +32,10 @@
   "name": "chiefrubberduck",
   "scripts": {
     "start": "node bin/cli.js",
-    "test": "node bin/cli.js --wisdom && node bin/cli.js --say \"the bug is not where you think it is\" && node bin/cli.js --statusline < /dev/null"
+    "test": "node test/duck.test.js && node bin/cli.js --wisdom && node bin/cli.js --say \"the bug is not where you think it is\" --season winter --golden > /dev/null && node bin/cli.js --statusline < /dev/null && node bin/cli.js --version"
   },
   "type": "commonjs",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/chiefrubberduck/rubberduck-cli.git"
