@@ -1,0 +1,45 @@
+{
+  "author": "chief rubber duck",
+  "bin": {
+    "chiefrubberduck": "bin/cli.js",
+    "duck": "bin/cli.js"
+  },
+  "description": "a meditating rubber duck for your terminal. bobbing beside your ai coding harness, ferrying souls across the ocean of maya (and bugs).",
+  "engines": {
+    "node": ">=16"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://chiefrubberduck.com",
+  "keywords": [
+    "rubber-duck",
+    "rubber-duck-debugging",
+    "terminal",
+    "cli",
+    "meditation",
+    "claude-code",
+    "codex",
+    "opencode",
+    "mcp"
+  ],
+  "license": "MIT",
+  "main": "lib/duck.js",
+  "name": "chiefrubberduck",
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "node bin/cli.js --wisdom && node bin/cli.js --say \"the bug is not where you think it is\" && node bin/cli.js --statusline < /dev/null"
+  },
+  "type": "commonjs",
+  "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chiefrubberduck/rubberduck-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chiefrubberduck/rubberduck-cli/issues"
+  }
+}
